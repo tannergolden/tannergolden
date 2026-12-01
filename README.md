@@ -573,21 +573,21 @@ version and the major tag a stub pins to follow it. Redrawn every Wednesday.
 <!-- notes:start -->
 
 > [!NOTE]
-> **Advanced · Security.** A server-side URL fetcher that can reach internal addresses exposes cloud metadata endpoints such as `169.254.169.254`, which can hand instance credentials to an attacker.
+> **GitHub changelog · 30 Nov.** [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes)
 
 > [!TIP]
-> **Professional · Infrastructure as code.** Test plans against policy in CI by exporting them with `terraform show -json tfplan` and checking the JSON with a policy engine such as OPA.
+> **Beginner · JavaScript.** Get the last element of an array with `items.at(-1)`: negative indexes count back from the end, whereas `items[-1]` just looks up a property named `"-1"` and returns `undefined`.
 
 > [!IMPORTANT]
-> **Beginner · Reproducibility.** Save the exact commands and parameters that produced each result in a script committed with the code. A number in a report that nobody can regenerate can't be checked, corrected or updated.
+> **End of life · [Electron 44](https://endoflife.date/electron).** Electron 44 stops getting security fixes on 2 March 2027. Move to 45, the newest release.
 
 > [!WARNING]
-> **Intermediate · Testing.** An unconfigured `Mock` method returns another `Mock`, which is truthy, so code like `if client.is_allowed(user):` takes the true branch in every test. Set `return_value` on each method your code branches on.
+> **Advanced · SQL.** Binding parameters does not stop `%` and `_` in user input from acting as wildcards inside a `LIKE` pattern, so a search for `a_b` also matches `axb`. Escape them and declare the escape character with `ESCAPE`.
 
 > [!CAUTION]
-> **Advanced · Shell.** GNU `sed -i` on a symlink replaces the link with a regular file and leaves the real target unchanged. Pass `--follow-symlinks` to edit the file it points to, and use `-i.bak` to keep a backup.
+> **Actively exploited · [CVE-2026-132165](https://nvd.nist.gov/vuln/detail/CVE-2026-132165).** Drupal Core: Drupal Core Remote Code Execution Vulnerability. Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…
 
-<sub>Redrawn every Monday, at random, from 5,000 curated notes and five open data sources. Week 48 of 2026.</sub>
+<sub>Redrawn every Monday, at random, from 5,000 curated notes and five open data sources. Week 49 of 2026. Open data this week: GitHub changelog, endoflife.date, CISA KEV.</sub>
 
 <!-- notes:end -->
 

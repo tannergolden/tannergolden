@@ -1,6 +1,6 @@
 {
  "drawn": {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "design": "medieval-illuminated",
   "holiday": null,
   "rainbow": null,
@@ -76,11 +76,11 @@
      "workflows": 11
     },
     "subject": "tannergolden",
-    "today": "2026-11-30"
+    "today": "2026-12-01"
    }
   },
   "elements": {
-   "asof": "2026-11-30T16:34:00Z",
+   "asof": "2026-12-01T23:27:00Z",
    "drawn": [
     "how-it-fits",
     "release-1",
@@ -184,7 +184,7 @@
      "badge-maker": 1,
      "big-week": 687,
      "blueprint": 2,
-     "branching-out": 10,
+     "branching-out": 11,
      "bug-hunter": 4,
      "by-the-book": 958,
      "century": 276,
@@ -215,7 +215,7 @@
      "gist-keeper": null,
      "gitmoji": 0,
      "green-light": 0,
-     "green-machine": 994,
+     "green-machine": 826,
      "green-wall": 0,
      "heavy-lifter": 81,
      "hello-world": 1439,
@@ -237,7 +237,7 @@
      "monolith": 276,
      "new-year": 0,
      "night-owl": 280,
-     "open-door": 9,
+     "open-door": 14,
      "open-hand": 0,
      "opening-move": 4,
      "packager": 1,
@@ -280,7 +280,7 @@
      "weekday-warrior": 34,
      "weekender": 9,
      "welcome-mat": 8,
-     "well-maintained": 9,
+     "well-maintained": 14,
      "year-of-code": 50
     },
     "delta": {
@@ -309,7 +309,7 @@
      "tannergolden/standards": "tannergolden"
     },
     "subject": "tannergolden",
-    "today": "2026-11-30",
+    "today": "2026-12-01",
     "values": {
      "commits": 1439,
      "followers": 13,
@@ -412,7 +412,8 @@
      "1": "2026-09-27"
     },
     "ach:open-door": {
-     "1": "2026-09-27"
+     "1": "2026-09-27",
+     "2": "2026-12-01"
     },
     "ach:opening-move": {
      "1": "2026-09-27"
@@ -607,7 +608,7 @@
     "tannergolden/intelligence": {
      "complete": true,
      "cursor": null,
-     "head": "946f88364f6bff6d1c15a064d678302e787d4ff7",
+     "head": "9cc3c26fc51637fd898ffa7313c1dbc766c876c4",
      "stats": {
       "authors": {
        "tannergolden": 53
@@ -683,7 +684,7 @@
     "tannergolden/markdown": {
      "complete": true,
      "cursor": null,
-     "head": "97c77a731cb2368038171e55d73791cdbf1f7bcc",
+     "head": "03cfcdbacd794cf734d2494330a614a70eb65225",
      "stats": {
       "authors": {
        "tannergolden": 165
@@ -742,7 +743,7 @@
     "tannergolden/path": {
      "complete": true,
      "cursor": null,
-     "head": "c4806032867c3221a01b67368a253c7a255c48c1",
+     "head": "b8437971cc46418c28b5342e2af38316a3454a89",
      "stats": {
       "authors": {
        "tannergolden": 148
@@ -827,7 +828,7 @@
     "tannergolden/standards": {
      "complete": true,
      "cursor": null,
-     "head": "03b4aa504a9e2460007473e3e526add8771b026c",
+     "head": "13c721f1ea8f7d55c55d3b7f4aea44844dec67b6",
      "stats": {
       "authors": {
        "tannergolden": 276
@@ -887,7 +888,7 @@
     "tannergolden/tannergolden": {
      "complete": true,
      "cursor": null,
-     "head": "82a75dfa8e1026a1cd9ca1508ad15a67a2175d03",
+     "head": "a81f678d4cfe9816a9ed4ffd5945ada3cfeea958",
      "stats": {
       "authors": {
        "tannergolden": 123

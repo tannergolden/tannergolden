@@ -64,6 +64,15 @@
       "issue": null,
       "arbiter": true,
       "at": "2026-11-25T22:31:45Z"
+    },
+    {
+      "move": "18x9",
+      "shown": "18x9",
+      "player": null,
+      "player_id": null,
+      "issue": null,
+      "arbiter": true,
+      "at": "2026-12-03T13:24:00Z"
     }
   ]
 }

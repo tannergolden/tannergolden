@@ -548,18 +548,18 @@ version and the major tag a stub pins to follow it. Redrawn every Wednesday.
 <div align="center">
 
 <!-- markdown:element:release-1:start -->
-<a href="https://github.com/tannergolden/intelligence/releases/latest">
+<a href="https://github.com/tannergolden/path/releases/latest">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/elements/release-1-dark.svg">
-  <img alt="tannergolden/intelligence. Universal rules for AI coding agents like Claude Code, Codex, Copilot and Cursor." src="assets/elements/release-1-day.svg">
+  <img alt="tannergolden/path. Golden path repository template." src="assets/elements/release-1-day.svg">
 </picture>
 </a>
 <!-- markdown:element:release-1:end -->
 <!-- markdown:element:release-2:start -->
-<a href="https://github.com/tannergolden/knowledge/releases/latest">
+<a href="https://github.com/tannergolden/standards/releases/latest">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/elements/release-2-dark.svg">
-  <img alt="tannergolden/knowledge. Second brain template for AI agents." src="assets/elements/release-2-day.svg">
+  <img alt="tannergolden/standards. Engineering standards plus reusable GitHub Actions workflows and composite actions that enforce them for any language." src="assets/elements/release-2-day.svg">
 </picture>
 </a>
 <!-- markdown:element:release-2:end -->

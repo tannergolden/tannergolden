@@ -25,7 +25,7 @@
     "profile": {
      "bio": "Infrastructure for AI research. Reproducibility, supply-chain hygiene, and CI that fails for the right reasons.",
      "company": "",
-     "contributions": 2963,
+     "contributions": 1560,
      "created": "2016-12-20",
      "followers": 13,
      "following": 0,
@@ -71,7 +71,7 @@
       "profile-readme",
       "ultimate-tic-tac-toe"
      ],
-     "updated": "2026-11-19",
+     "updated": "2026-12-04",
      "watchers": 0,
      "workflows": 11
     },
@@ -80,7 +80,7 @@
    }
   },
   "elements": {
-   "asof": "2026-12-04T05:44:00Z",
+   "asof": "2026-12-04T22:07:00Z",
    "drawn": [
     "how-it-fits",
     "release-1",
@@ -123,7 +123,8 @@
      "2026-11-08": 1356,
      "2026-11-14": 1429,
      "2026-11-20": 1439,
-     "2026-12-03": 1453
+     "2026-12-03": 1453,
+     "2026-12-04": 1469
     },
     "followers": {
      "2026-09-27": 14,
@@ -175,7 +176,8 @@
      "2026-11-11": 26,
      "2026-11-12": 27,
      "2026-11-13": 28,
-     "2026-11-14": 29
+     "2026-11-14": 29,
+     "2026-12-04": 10
     }
    },
    "last": {
@@ -184,12 +186,12 @@
      "auto-pilot": 10,
      "backed": 0,
      "badge-maker": 1,
-     "big-week": 687,
+     "big-week": 584,
      "blueprint": 2,
      "branching-out": 11,
      "bug-hunter": 5,
-     "by-the-book": 972,
-     "century": 279,
+     "by-the-book": 986,
+     "century": 283,
      "closer": 18,
      "comeback": 1,
      "constellation": 0,
@@ -198,7 +200,7 @@
      "curator": 10,
      "curious": 0,
      "documented": 10,
-     "duet": 762,
+     "duet": 776,
      "early-bird": 92,
      "fan-club": 0,
      "first-light": 10,
@@ -208,7 +210,7 @@
      "founder": null,
      "four-seasons": 0,
      "friday-deploy": 0,
-     "friday-the-13th": 1,
+     "friday-the-13th": 0,
      "front-door": 1,
      "full-house": 0,
      "gatekeeper": 10,
@@ -217,10 +219,10 @@
      "gist-keeper": null,
      "gitmoji": 0,
      "green-light": 0,
-     "green-machine": 934,
+     "green-machine": 1014,
      "green-wall": 0,
      "heavy-lifter": 81,
-     "hello-world": 1453,
+     "hello-world": 1469,
      "homecoming": 0,
      "house-rules": 10,
      "inbox-zero": 0,
@@ -232,14 +234,14 @@
      "locksmith": 10,
      "long-game": 2,
      "long-haul": 0,
-     "lunch-break": 43,
+     "lunch-break": 50,
      "marathon-day": 416,
      "merge-master": 5,
      "midnight-oil": 0,
-     "monolith": 279,
+     "monolith": 283,
      "new-year": 0,
      "night-owl": 288,
-     "open-door": 14,
+     "open-door": 16,
      "open-hand": 0,
      "opening-move": 5,
      "packager": 1,
@@ -254,17 +256,17 @@
      "roadmap": 0,
      "round-number": 0,
      "roundtable": 0,
-     "scribe": 344,
-     "second-opinion": 0,
+     "scribe": 352,
+     "second-opinion": 2,
      "second-pair-of-eyes": 0,
      "semver": 15,
      "shipped": 15,
      "shipwright": 15,
-     "signed": 714,
-     "sprint": 1165,
+     "signed": 721,
+     "sprint": 749,
      "standard-bearer": 1,
      "stargazer": 1,
-     "surgeon": 308,
+     "surgeon": 313,
      "sweeping-change": 68,
      "team-player": 0,
      "tested": 35,
@@ -279,22 +281,22 @@
      "veteran": 9,
      "voice": 0,
      "watched": 0,
-     "weekday-warrior": 35,
-     "weekender": 9,
+     "weekday-warrior": 23,
+     "weekender": 8,
      "welcome-mat": 8,
      "well-maintained": 14,
-     "year-of-code": 51
+     "year-of-code": 37
     },
     "delta": {
-     "commits": 14,
+     "commits": 30,
      "followers": 0,
      "pulls": 1,
      "repos": 0,
      "streak": 0
     },
     "extra": {
-     "currentStreak": 1,
-     "streak": 29,
+     "currentStreak": 2,
+     "streak": 10,
      "years": 9
     },
     "mode": "profile",
@@ -313,14 +315,14 @@
     "subject": "tannergolden",
     "today": "2026-12-04",
     "values": {
-     "commits": 1453,
+     "commits": 1469,
      "followers": 13,
      "issues": 0,
      "pulls": 5,
      "repos": 10,
-     "reviews": 0,
+     "reviews": 2,
      "stars": 1,
-     "streak": 29
+     "streak": 10
     }
    },
    "reached": {
@@ -407,6 +409,9 @@
     "ach:locksmith": {
      "1": "2026-09-27"
     },
+    "ach:lunch-break": {
+     "1": "2026-12-04"
+    },
     "ach:marathon-day": {
      "3": "2026-09-27"
     },
@@ -431,6 +436,9 @@
     },
     "ach:scribe": {
      "1": "2026-09-27"
+    },
+    "ach:second-opinion": {
+     "1": "2026-12-04"
     },
     "ach:semver": {
      "1": "2026-11-08"
@@ -610,14 +618,15 @@
     "tannergolden/intelligence": {
      "complete": true,
      "cursor": null,
-     "head": "c73fda7476c432894402e95e8fa0ca2caecd2b6e",
+     "head": "69303389e2aba49ce235c58881d4e62a30139f39",
      "stats": {
       "authors": {
-       "tannergolden": 59
+       "tannergolden": 63
       },
-      "coauthored": 56,
-      "conventional": 59,
+      "coauthored": 60,
+      "conventional": 63,
       "days": [
+       "2026-12-04",
        "2026-12-03",
        "2026-11-14",
        "2026-11-07",
@@ -630,7 +639,7 @@
       "emoji": 0,
       "fix": 15,
       "heavy": 12,
-      "lunch": 3,
+      "lunch": 6,
       "max_files": 544,
       "max_lines": 35428,
       "midnight": 0,
@@ -639,12 +648,12 @@
       "refresh": 0,
       "refresh_days": {},
       "revert": 0,
-      "signed": 51,
+      "signed": 52,
       "sweeping": 11,
       "test": 0,
-      "total": 59
+      "total": 63
      },
-     "total": 59
+     "total": 63
     },
     "tannergolden/knowledge": {
      "complete": true,
@@ -687,7 +696,7 @@
     "tannergolden/markdown": {
      "complete": true,
      "cursor": null,
-     "head": "03cfcdbacd794cf734d2494330a614a70eb65225",
+     "head": "46acbf12ab1533bf0e77cdefb5b13b6677ad8324",
      "stats": {
       "authors": {
        "tannergolden": 165
@@ -746,14 +755,15 @@
     "tannergolden/path": {
      "complete": true,
      "cursor": null,
-     "head": "9b166ad54f2e2976464453d7a45f5d23f07f4b57",
+     "head": "cc97f94a1b7b26b1a6b8963c94229a2fb58f242e",
      "stats": {
       "authors": {
-       "tannergolden": 153
+       "tannergolden": 156
       },
-      "coauthored": 63,
-      "conventional": 153,
+      "coauthored": 66,
+      "conventional": 156,
       "days": [
+       "2026-12-04",
        "2026-12-03",
        "2026-11-14",
        "2026-10-28",
@@ -772,26 +782,26 @@
        "2026-07-28",
        "2026-07-27"
       ],
-      "docs": 68,
+      "docs": 70,
       "early": 13,
       "emoji": 0,
       "fix": 3,
       "heavy": 3,
-      "lunch": 0,
+      "lunch": 2,
       "max_files": 122,
       "max_lines": 5087,
       "midnight": 0,
       "night": 112,
-      "onefile": 93,
+      "onefile": 95,
       "refresh": 0,
       "refresh_days": {},
       "revert": 0,
-      "signed": 52,
+      "signed": 53,
       "sweeping": 4,
       "test": 0,
-      "total": 153
+      "total": 156
      },
-     "total": 153
+     "total": 156
     },
     "tannergolden/play": {
      "complete": true,
@@ -832,14 +842,15 @@
     "tannergolden/standards": {
      "complete": true,
      "cursor": null,
-     "head": "ee819a95b8be8a32dd3174b0f7e59379e416689e",
+     "head": "c5234c0a3edebdb6ce80d6d177b8537870228fd3",
      "stats": {
       "authors": {
-       "tannergolden": 279
+       "tannergolden": 283
       },
-      "coauthored": 188,
-      "conventional": 273,
+      "coauthored": 192,
+      "conventional": 277,
       "days": [
+       "2026-12-04",
        "2026-12-03",
        "2026-11-14",
        "2026-11-05",
@@ -869,38 +880,39 @@
        "2026-07-26",
        "2026-07-24"
       ],
-      "docs": 91,
+      "docs": 94,
       "early": 17,
       "emoji": 0,
       "fix": 66,
       "heavy": 4,
-      "lunch": 25,
+      "lunch": 27,
       "max_files": 203,
       "max_lines": 7547,
       "midnight": 0,
       "night": 41,
-      "onefile": 71,
+      "onefile": 72,
       "refresh": 0,
       "refresh_days": {},
       "revert": 0,
-      "signed": 202,
+      "signed": 204,
       "sweeping": 3,
       "test": 5,
-      "total": 279
+      "total": 283
      },
-     "total": 279
+     "total": 283
     },
     "tannergolden/tannergolden": {
      "complete": true,
      "cursor": null,
-     "head": "d95ca08b27fc57f0e95bea9ae57dc3faad1f751d",
+     "head": "7c89e782e3a998d88d3eac01aa1c1a50a50175c6",
      "stats": {
       "authors": {
-       "tannergolden": 123
+       "tannergolden": 126
       },
-      "coauthored": 122,
-      "conventional": 122,
+      "coauthored": 125,
+      "conventional": 125,
       "days": [
+       "2026-12-04",
        "2026-11-14",
        "2026-11-05",
        "2026-10-26",
@@ -918,7 +930,7 @@
        "2026-09-27",
        "2026-09-26"
       ],
-      "docs": 32,
+      "docs": 35,
       "early": 6,
       "emoji": 0,
       "fix": 26,
@@ -928,7 +940,7 @@
       "max_lines": 25657,
       "midnight": 0,
       "night": 30,
-      "onefile": 32,
+      "onefile": 34,
       "refresh": 52,
       "refresh_days": {
        "2026-09-27": 5,
@@ -948,12 +960,12 @@
        "2026-10-20": 4
       },
       "revert": 0,
-      "signed": 97,
+      "signed": 100,
       "sweeping": 1,
       "test": 5,
-      "total": 123
+      "total": 126
      },
-     "total": 175
+     "total": 178
     }
    }
   }

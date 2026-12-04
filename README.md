@@ -365,8 +365,8 @@ Follow the arrows from the rules to this page.
 [`standards`](https://github.com/tannergolden/standards) holds the rules and
 the reusable workflows that enforce them, called by link and never copied, so
 a fix lands once and reaches every repository pinned to it.
-[`path`](https://github.com/tannergolden/path) is the template every new
-repository starts from, already wired to those workflows. A repository that
+[`path`](https://github.com/tannergolden/path) is the template a new
+repository can start from, already wired to those workflows. A repository that
 wants a drawn README adds one
 [`markdown`](https://github.com/tannergolden/markdown) stub. Once a day the kit
 it calls measures the repository, or here the account, redraws what moved and
@@ -393,7 +393,7 @@ The repositories the rest of this account runs on, most important first.
    enforce them, from CI and security scanning to branch protection and
    releases.
 2. [`path`](https://github.com/tannergolden/path): the golden path template
-   new repositories start from, with the folder layout, community health
+   a new repository can start from, with the folder layout, community health
    files, development container and CI already wired to `standards`.
    Repositories made from it take its later fixes through Template Sync.
 3. [`intelligence`](https://github.com/tannergolden/intelligence): one set of

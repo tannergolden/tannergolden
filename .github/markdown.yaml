@@ -84,8 +84,8 @@ elements:
     title: Schematic of tannergolden
     desc: >-
       Standards holds the rules and the reusable workflows every repository
-      calls at v1, and the Golden Path template follows them by link, so every
-      new repository starts from it. A repository adds one Markdown stub, and
+      calls at v1, and the Golden Path template follows them by link, so a
+      repository made from it does too. A repository adds one Markdown stub, and
       once a day, at 00:00 EST, the kit it calls measures the page and redraws
       what moved in one commit: the header and footer, the badges, this
       schematic and the placards, and the trophies. The stub names the page's

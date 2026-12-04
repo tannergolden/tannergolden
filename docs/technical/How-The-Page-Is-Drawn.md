@@ -28,6 +28,7 @@ _Typed around the markers, drawn between them._
 | Play Against Me      | its prose by hand, then `markdown:element:chess`, `checkers`, `pentago` and `tictac` | the kit    | each game's region of the settings                     |
 | Hall of Fame         | `markdown:element:hall-of-fame`                                                      | the kit    | the `hall` region                                      |
 | How It Fits Together | its prose by hand, then `markdown:element:how-it-fits`                               | the kit    | the `how-it-fits` element, written by hand             |
+| Core Repositories    | none                                                                                 | by hand    |                                                        |
 | Trophies             | `markdown:trophies`                                                                  | the kit    | GitHub's figures, and `trophies:`                      |
 | Latest Releases      | `markdown:element:release-1`, `release-2`                                            | the kit    | the `releases` region                                  |
 | Field Notes          | `notes:start`, `notes:end`                                                           | `notes.py` | the library in `.github/notes/`, and five open sources |

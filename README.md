@@ -384,6 +384,49 @@ depends on a third-party service.
 
 ---
 
+## 🧱 Core Repositories
+
+The repositories the rest of this account runs on, most important first.
+
+1. [`standards`](https://github.com/tannergolden/standards): the rules every
+   repository here follows, and the reusable workflows and actions that
+   enforce them, from CI and security scanning to branch protection and
+   releases.
+2. [`path`](https://github.com/tannergolden/path): the golden path template
+   new repositories start from, with the folder layout, community health
+   files, development container and CI already wired to `standards`.
+   Repositories made from it take its later fixes through Template Sync.
+3. [`intelligence`](https://github.com/tannergolden/intelligence): one set of
+   rules for every AI coding agent that works on this account, such as Claude
+   Code, Codex, Copilot and Cursor, written once and tested by evals. It
+   reaches each repository as its `AGENTS.md`, and each machine through
+   `dotfiles`.
+4. [`environment`](https://github.com/tannergolden/environment): the pinned
+   toolchain behind every repository's checks, published as one versioned
+   container image, so CI, cloud sessions and development containers run the
+   same tools at the same versions.
+5. [`.github`](https://github.com/tannergolden/.github): the default code of
+   conduct, contributing guide, governance, security policy, support guide,
+   issue forms and pull request template for every repository without its
+   own. Its Apply Standards workflow gives a repository the standards'
+   settings, labels and rulesets.
+6. [`markdown`](https://github.com/tannergolden/markdown): the kit that draws
+   README headers, badges, trophies and footers as committed SVGs on a
+   schedule, with no third-party server. It draws most of this page, the
+   game boards included.
+7. [`dotfiles`](https://github.com/tannergolden/dotfiles): a synthwave arcade
+   cabinet for macOS Terminal, written in zsh, that also sets up a new machine
+   and installs the `intelligence` rules into every AI coding app on it.
+8. [`knowledge`](https://github.com/tannergolden/knowledge): a template for a
+   personal knowledge vault in plain Markdown, which gives AI agents such as
+   Claude, Grok or Gemini lasting memory and context about the person who
+   keeps it, with no database.
+9. [`tannergolden`](https://github.com/tannergolden/tannergolden): this
+   profile, the front page of the account and the home of the four games
+   above.
+
+---
+
 <!-- markdown:trophies:start -->
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/level.svg"><img src="assets/trophies/level-day.svg" alt="tannergolden: level 28, 12,447 XP, case 45% complete, 1-day streak"></picture>

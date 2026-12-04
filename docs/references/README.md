@@ -52,7 +52,7 @@ redraw it in the same commit as a change to the folder.
 ## 🔗 See also
 
 - [Documentation index](../README.md) - every document this project keeps
-- [References](https://github.com/tannergolden/standards/blob/Development/docs/references/README.md) - the shared glossary and label registry
+- [References](https://github.com/tannergolden/standards/blob/v1/docs/references/README.md) - the shared glossary and label registry
 
 ---
 

@@ -251,7 +251,7 @@ cat "$work/out/comment.md" "$work/out/commit.txt"
   keeps
 - [When A Move Fails](https://github.com/tannergolden/play/blob/Development/docs/operations/GitHub-App.md#-when-a-move-fails) -
   tannergolden/play's side of the same failures
-- [Troubleshooting](https://github.com/tannergolden/standards/blob/Development/docs/operations/Troubleshooting.md) -
+- [Troubleshooting](https://github.com/tannergolden/standards/blob/v1/docs/operations/Troubleshooting.md) -
   the standards' own, for what every repository shares
 
 ---

@@ -24,7 +24,7 @@ _What this project adds. The rest is in the standards._
 How a change moves through this project, from its first commit to its release,
 and how a release reaches the people who use it. Branching, commits, reviews,
 pipelines, testing and versioning are written down once, in the standards'
-[Distribution & Workflow](https://github.com/tannergolden/standards/blob/Development/docs/distribution/README.md),
+[Distribution & Workflow](https://github.com/tannergolden/standards/blob/v1/docs/distribution/README.md),
 and followed here by link. This folder holds what this project adds to them, or
 does its own way.
 
@@ -56,7 +56,7 @@ redraw it in the same commit as a change to the folder.
 ## 🔗 See also
 
 - [Documentation index](../README.md) - every document this project keeps
-- [Distribution & Workflow](https://github.com/tannergolden/standards/blob/Development/docs/distribution/README.md) - the shared workflow, from a branch to a release
+- [Distribution & Workflow](https://github.com/tannergolden/standards/blob/v1/docs/distribution/README.md) - the shared workflow, from a branch to a release
 
 ---
 

@@ -51,7 +51,7 @@ redraw it in the same commit as a change to the folder.
 ## 🔗 See also
 
 - [Documentation index](../README.md) - every document this project keeps
-- [Introduction](https://github.com/tannergolden/standards/blob/Development/docs/introduction/README.md) - the principles and environment every repository on the standards shares
+- [Introduction](https://github.com/tannergolden/standards/blob/v1/docs/introduction/README.md) - the principles and environment every repository on the standards shares
 
 ---
 

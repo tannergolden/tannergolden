@@ -52,7 +52,7 @@ For the owner, a maintainer or an agent about to change something here:
 ## 📁 The Seven Folders
 
 The profile's documents sit in the same seven folders as the
-[standards' own](https://github.com/tannergolden/standards/blob/Development/docs/README.md),
+[standards' own](https://github.com/tannergolden/standards/blob/v1/docs/README.md),
 so every repository on the standards reads the same way:
 
 ```bash

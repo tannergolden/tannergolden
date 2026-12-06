@@ -1,7 +1,7 @@
 {
   "game": 1,
   "started": "2026-10-17T10:55:58Z",
-  "fen": "rnbk1bnr/pppp1ppp/4p3/3P4/3Q3q/4B3/PPP1PPPP/RN2KBNR b KQ - 4 4",
+  "fen": "rnbk1bnr/pppp1ppp/4p2q/3P4/3Q4/4B3/PPP1PPPP/RN2KBNR w KQ - 5 5",
   "moves": [
     {
       "uci": "d2d4",
@@ -65,6 +65,15 @@
       "issue": null,
       "arbiter": true,
       "at": "2026-11-29T00:37:56Z"
+    },
+    {
+      "uci": "h4h6",
+      "san": "Qh6",
+      "player": null,
+      "player_id": null,
+      "issue": null,
+      "arbiter": true,
+      "at": "2026-12-06T07:30:34Z"
     }
   ]
 }

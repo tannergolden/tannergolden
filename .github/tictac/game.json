@@ -68,6 +68,15 @@
       "issue": null,
       "arbiter": true,
       "at": "2026-11-29T00:37:56Z"
+    },
+    {
+      "move": "a9",
+      "shown": "Xa9",
+      "player": null,
+      "player_id": null,
+      "issue": null,
+      "arbiter": true,
+      "at": "2026-12-06T07:30:34Z"
     }
   ]
 }

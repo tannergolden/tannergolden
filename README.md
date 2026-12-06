@@ -17,7 +17,7 @@ type: index
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banners/header-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banners/header-still-day.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/header-dark.svg">
-  <img alt="Tanner Golden: Infrastructure for AI research. Reproducibility, supply-chain hygiene, and CI that fails for the right reasons. Built to be rebuilt. All times in EST. Account: @tannergolden. Repositories: 10. Contributions, last year: 1,580. Language: Python. Member since: 2016. Site: tannergolden.com." src="assets/banners/header-day.svg">
+  <img alt="Tanner Golden: Infrastructure for AI research. Reproducibility, supply-chain hygiene, and CI that fails for the right reasons. Built to be rebuilt. All times in EST. Account: @tannergolden. Repositories: 11. Contributions, last year: 1,621. Language: Python. Member since: 2016. Site: tannergolden.com." src="assets/banners/header-day.svg">
 </picture>
 
 </div>
@@ -88,95 +88,98 @@ guide: [Chess](docs/library/Chess.md), [Checkers](docs/library/Checkers.md),
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/elements/chess-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/elements/chess-still-day.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/elements/chess-dark.svg">
-  <img alt="Chess: game 1, move 4. Game 1 of @tannergolden against GitHub, after 4. Be3: bishop from c1 to e3. It is GitHub&#x27;s turn, due by 5 Dec. White: king e1; queen d4; rooks a1 and h1; bishops e3 and f1; knights b1 and g1; pawns a2, b2, c2, d5, e2, f2, g2 and h2. Black: king d8; queen h4; rooks a8 and h8; bishops c8 and f8; knights b8 and g8; pawns a7, b7, c7, d7, e6, f7, g7 and h7." src="assets/elements/chess-day.svg">
+  <img alt="Chess: game 1, move 5. Game 1 of @tannergolden against GitHub, after 4... Qh6: queen from h4 to h6. It is @tannergolden&#x27;s turn, due by 13 Dec. White: king e1; queen d4; rooks a1 and h1; bishops e3 and f1; knights b1 and g1; pawns a2, b2, c2, d5, e2, f2, g2 and h2. Black: king d8; queen h6; rooks a8 and h8; bishops c8 and f8; knights b8 and g8; pawns a7, b7, c7, d7, e6, f7, g7 and h7." src="assets/elements/chess-day.svg">
 </picture>
 
 <details>
-<summary>♚ <b>GitHub's Turn</b> · 40 legal moves · open to choose one</summary>
+<summary>♔ <b>@tannergolden's Turn</b> · 43 legal moves · only @tannergolden can play these</summary>
 
 <details>
-<summary>♚ King · 2 moves</summary>
+<summary>♔ King · 2 moves</summary>
 
 |  | Move | In words | Play |
 | :-: | :--- | :--- | :-: |
-| 🤴 | **King Move** `Ke8` | King from d8 to e8 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d8e8%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 🤴 | **King Move** `Ke7` | King from d8 to e7 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d8e7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-
-</details>
-
-<details>
-<summary>♛ Queen · 13 moves</summary>
-
-|  | Move | In words | Play |
-| :-: | :--- | :--- | :-: |
-| ⚔️ | **Queen Takes Queen** `Qxd4` | Queen from h4 takes the queen on d4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4d4%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Retreat** `Qe7` | Queen from h4 to e7 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4e7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Move** `Qe4` | Queen from h4 to e4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4e4%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Retreat** `Qf6` | Queen from h4 to f6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4f6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Move** `Qf4` | Queen from h4 to f4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4f4%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⚔️ | **Queen Takes Pawn** `Qxf2` | Queen from h4 takes the pawn on f2 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4f2%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Retreat** `Qg5` | Queen from h4 to g5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4g5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Move** `Qg4` | Queen from h4 to g4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4g4%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Move** `Qg3` | Queen from h4 to g3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4g3%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Retreat** `Qh6` | Queen from h4 to h6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4h6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Retreat** `Qh5` | Queen from h4 to h5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4h5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 👸 | **Queen Move** `Qh3` | Queen from h4 to h3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4h3%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⚔️ | **Queen Takes Pawn** `Qxh2` | Queen from h4 takes the pawn on h2 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h4h2%20%C2%B7%20game%201%20%C2%B7%20move%208) |
+| 🤴 | **King Move** `Kd2` | King from e1 to d2 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e1d2%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 🤴 | **King Move** `Kd1` | King from e1 to d1 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e1d1%20%C2%B7%20game%201%20%C2%B7%20move%209) |
 
 </details>
 
 <details>
-<summary>♝ Bishop · 5 moves</summary>
+<summary>♕ Queen · 17 moves</summary>
 
 |  | Move | In words | Play |
 | :-: | :--- | :--- | :-: |
-| ⛪ | **Bishop Move** `Ba3` | Bishop from f8 to a3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f8a3%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⛪ | **Bishop Move** `Bb4` | Bishop from f8 to b4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f8b4%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⛪ | **Bishop Move** `Bc5` | Bishop from f8 to c5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f8c5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⛪ | **Bishop Move** `Bd6` | Bishop from f8 to d6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f8d6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⛪ | **Bishop Move** `Be7` | Bishop from f8 to e7 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f8e7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
+| ⚔️ | **Queen Takes Pawn** `Qxa7` | Queen from d4 takes the pawn on a7 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4a7%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qa4` | Queen from d4 to a4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4a4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qb6` | Queen from d4 to b6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4b6%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qb4` | Queen from d4 to b4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4b4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qc5` | Queen from d4 to c5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4c5%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qc4` | Queen from d4 to c4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4c4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Retreat** `Qc3` | Queen from d4 to c3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4c3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Retreat** `Qd3` | Queen from d4 to d3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4d3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Retreat** `Qd2` | Queen from d4 to d2 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4d2%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Retreat** `Qd1` | Queen from d4 to d1 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4d1%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qe5` | Queen from d4 to e5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4e5%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qe4` | Queen from d4 to e4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4e4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qf6` | Queen from d4 to f6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4f6%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qf4` | Queen from d4 to f4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4f4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ⚔️ | **Queen Takes Pawn** `Qxg7` | Queen from d4 takes the pawn on g7 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4g7%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qg4` | Queen from d4 to g4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4g4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 👸 | **Queen Move** `Qh4` | Queen from d4 to h4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d4h4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
 
 </details>
 
 <details>
-<summary>♞ Knights · 5 moves</summary>
+<summary>♗ Bishop · 5 moves</summary>
 
 |  | Move | In words | Play |
 | :-: | :--- | :--- | :-: |
-| 🐴 | **Knight Move** `Na6` | Knight from b8 to a6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b8a6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 🐴 | **Knight Move** `Nc6` | Knight from b8 to c6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b8c6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 🐴 | **Knight Move** `Ne7` | Knight from g8 to e7 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g8e7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 🐴 | **Knight Move** `Nf6` | Knight from g8 to f6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g8f6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 🐴 | **Knight Move** `Nh6` | Knight from g8 to h6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g8h6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
+| ⛪ | **Bishop Retreat** `Bc1` | Bishop from e3 to c1 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e3c1%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ⛪ | **Bishop Retreat** `Bd2` | Bishop from e3 to d2 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e3d2%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ⛪ | **Bishop Move** `Bf4` | Bishop from e3 to f4 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e3f4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ⛪ | **Bishop Move** `Bg5` | Bishop from e3 to g5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e3g5%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ⚔️ | **Bishop Takes Queen** `Bxh6` | Bishop from e3 takes the queen on h6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e3h6%20%C2%B7%20game%201%20%C2%B7%20move%209) |
 
 </details>
 
 <details>
-<summary>♟ Pawns · 15 moves</summary>
+<summary>♘ Knights · 5 moves</summary>
 
 |  | Move | In words | Play |
 | :-: | :--- | :--- | :-: |
-| ♟️ | **Pawn Push** `a6` | Pawn from a7 to a6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20a7a6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Double Pawn Push** `a5` | Pawn from a7 to a5, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20a7a5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `b6` | Pawn from b7 to b6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b7b6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Double Pawn Push** `b5` | Pawn from b7 to b5, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b7b5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `c6` | Pawn from c7 to c6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20c7c6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Double Pawn Push** `c5` | Pawn from c7 to c5, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20c7c5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `d6` | Pawn from d7 to d6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d7d6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ⚔️ | **Pawn Takes Pawn** `exd5` | Pawn from e6 takes the pawn on d5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e6d5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `e5` | Pawn from e6 to e5 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20e6e5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `f6` | Pawn from f7 to f6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f7f6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Double Pawn Push** `f5` | Pawn from f7 to f5, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f7f5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `g6` | Pawn from g7 to g6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g7g6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Double Pawn Push** `g5` | Pawn from g7 to g5, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g7g5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Pawn Push** `h6` | Pawn from h7 to h6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h7h6%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| ♟️ | **Double Pawn Push** `h5` | Pawn from h7 to h5, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h7h5%20%C2%B7%20game%201%20%C2%B7%20move%208) |
+| 🐴 | **Knight Move** `Na3` | Knight from b1 to a3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b1a3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 🐴 | **Knight Move** `Nc3` | Knight from b1 to c3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b1c3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 🐴 | **Knight Move** `Nd2` | Knight from b1 to d2 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b1d2%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 🐴 | **Knight Move** `Nf3` | Knight from g1 to f3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g1f3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 🐴 | **Knight Move** `Nh3` | Knight from g1 to h3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g1h3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+
+</details>
+
+<details>
+<summary>♙ Pawns · 14 moves</summary>
+
+|  | Move | In words | Play |
+| :-: | :--- | :--- | :-: |
+| ♟️ | **Double Pawn Push** `a4` | Pawn from a2 to a4, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20a2a4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `a3` | Pawn from a2 to a3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20a2a3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Double Pawn Push** `b4` | Pawn from b2 to b4, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b2b4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `b3` | Pawn from b2 to b3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20b2b3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Double Pawn Push** `c4` | Pawn from c2 to c4, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20c2c4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `c3` | Pawn from c2 to c3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20c2c3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `d6` | Pawn from d5 to d6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d5d6%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ⚔️ | **Pawn Takes Pawn** `dxe6` | Pawn from d5 takes the pawn on e6 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20d5e6%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Double Pawn Push** `f4` | Pawn from f2 to f4, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f2f4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `f3` | Pawn from f2 to f3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20f2f3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Double Pawn Push** `g4` | Pawn from g2 to g4, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g2g4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `g3` | Pawn from g2 to g3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20g2g3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Double Pawn Push** `h4` | Pawn from h2 to h4, two squares | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h2h4%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| ♟️ | **Pawn Push** `h3` | Pawn from h2 to h3 | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=chess%3A%20h2h3%20%C2%B7%20game%201%20%C2%B7%20move%209) |
 
 </details>
 
 </details>
 
-Anyone but @tannergolden can play on this turn, and the first pick in is played. The move is due by 5 Dec, 19:37 EST, or the Arbiter plays a random legal move.
+Only @tannergolden can play on this turn: a pick from anyone else is turned away with a comment on its issue. The move is due by 13 Dec, 02:30 EST, or the Arbiter plays a random legal move.
 <!-- markdown:element:chess:end -->
 
 <!-- markdown:element:checkers:start -->
@@ -306,27 +309,26 @@ Anyone but @tannergolden can play on this turn, and the first pick in is played.
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/elements/tictac-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/elements/tictac-still-day.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/elements/tictac-dark.svg">
-  <img alt="Tic-Tac: game 1, move 3. Game 1 of @tannergolden against GitHub, @tannergolden plays X and GitHub O, under the Ghost Rule. Ghosts lock e5 and d2. After 3. Od6, the Arbiter&#x27;s move for GitHub: O takes the upper left corner of the centre board. It is @tannergolden&#x27;s turn as X, in the upper left board, due by 5 Dec. Boards won: X 0, O 0." src="assets/elements/tictac-day.svg">
+  <img alt="Tic-Tac: game 1, move 4. Game 1 of @tannergolden against GitHub, @tannergolden plays X and GitHub O, under the Ghost Rule. Ghosts lock e5 and d2. After 3... Xa9, the Arbiter&#x27;s move for @tannergolden: X takes the upper left corner of the upper left board. It is GitHub&#x27;s turn as O, in the upper left board, due by 13 Dec. Boards won: X 0, O 0." src="assets/elements/tictac-day.svg">
 </picture>
 
 <details>
-<summary>❌ <b>@tannergolden's Turn</b> · 9 open squares · only @tannergolden can play these</summary>
+<summary>⭕ <b>GitHub's Turn</b> · 8 open squares · open to choose one</summary>
 
 |  | Move | In words | Play |
 | :-: | :--- | :--- | :-: |
-| 📐 | **Corner Move** `Xa9` | X takes the upper left corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20a9%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📏 | **Edge Move** `Xb9` | X takes the top edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20b9%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📐 | **Corner Move** `Xc9` | X takes the upper right corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20c9%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📏 | **Edge Move** `Xa8` | X takes the left edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20a8%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 🔳 | **Centre Move** `Xb8` | X takes the centre of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20b8%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📏 | **Edge Move** `Xc8` | X takes the right edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20c8%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📐 | **Corner Move** `Xa7` | X takes the lower left corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20a7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📏 | **Edge Move** `Xb7` | X takes the bottom edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20b7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
-| 📐 | **Corner Move** `Xc7` | X takes the lower right corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20c7%20%C2%B7%20game%201%20%C2%B7%20move%208) |
+| 📏 | **Edge Move** `Ob9` | O takes the top edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20b9%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 📐 | **Corner Move** `Oc9` | O takes the upper right corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20c9%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 📏 | **Edge Move** `Oa8` | O takes the left edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20a8%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 🔳 | **Centre Move** `Ob8` | O takes the centre of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20b8%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 📏 | **Edge Move** `Oc8` | O takes the right edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20c8%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 📐 | **Corner Move** `Oa7` | O takes the lower left corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20a7%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 📏 | **Edge Move** `Ob7` | O takes the bottom edge of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20b7%20%C2%B7%20game%201%20%C2%B7%20move%209) |
+| 📐 | **Corner Move** `Oc7` | O takes the lower right corner of the upper left board | [Play ↗](https://github.com/tannergolden/play/issues/new?template=move.yml&title=tictac%3A%20c7%20%C2%B7%20game%201%20%C2%B7%20move%209) |
 
 </details>
 
-Only @tannergolden can play on this turn: a pick from anyone else is turned away with a comment on its issue. The move is due by 5 Dec, 19:37 EST, or the Arbiter plays a random legal move.
+Anyone but @tannergolden can play on this turn, and the first pick in is played. The move is due by 13 Dec, 02:30 EST, or the Arbiter plays a random legal move. Where a mark goes in its board sends the other side to the board in that place, three in a row wins a board, and three boards in a row wins the game; once neither side can win three boards in a row, it is a draw.
 
 </details>
 <!-- markdown:element:tictac:end -->
@@ -429,20 +431,20 @@ The repositories the rest of this account runs on, most important first.
 
 <!-- markdown:trophies:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/level.svg"><img src="assets/trophies/level-day.svg" alt="tannergolden: level 28, 12,502 XP, case 46% complete, 3-day streak"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/next-up.svg"><img src="assets/trophies/next-up-day.svg" alt="Next up: Generous 94%, Signed II 72%, Curator II 66%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/level.svg"><img src="assets/trophies/level-day.svg" alt="tannergolden: level 27, 11,839 XP, case 46% complete, 4-day streak"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/next-up.svg"><img src="assets/trophies/next-up-day.svg" alt="Next up: Generous 94%, Signed II 75%, Merge Master I 68%"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/commits.svg"><img src="assets/trophies/commits-day.svg" alt="Commits trophy: Silver, 1,488, 65% to Gold, top 9.7%, up 49 this week"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-repos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/repos.svg"><img src="assets/trophies/repos-day.svg" alt="Repositories trophy: Bronze, 10, 50% to Silver, top 30%"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/commits.svg"><img src="assets/trophies/commits-day.svg" alt="Commits trophy: Silver, 1,516, 67% to Gold, top 9.6%, up 77 this week"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-repos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/repos.svg"><img src="assets/trophies/repos-day.svg" alt="Repositories trophy: Bronze, 11, 60% to Silver, top 28%, up 1 this week"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-streak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/streak.svg"><img src="assets/trophies/streak-day.svg" alt="Longest Streak trophy: Bronze, 10 days, 13% to Silver, top 39%"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-followers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/followers.svg"><img src="assets/trophies/followers-day.svg" alt="Followers trophy: Unranked, 13, 52% to Bronze"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-pulls"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/pulls.svg"><img src="assets/trophies/pulls-day.svg" alt="Pull Requests trophy: Bronze, 6, 5% to Silver, top 42%, up 2 this week"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-pulls"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/pulls.svg"><img src="assets/trophies/pulls-day.svg" alt="Pull Requests trophy: Bronze, 17, 60% to Silver, top 29%, up 13 this week"></picture></a>
 </p>
 
 <details>
-<summary><b>Achievements</b> · 49 of 104 earned · next: Generous, 94%</summary>
+<summary><b>Achievements</b> · 48 of 103 earned · next: Generous, 94%</summary>
 
 <p align="center"><b>Milestones</b></p>
 <p align="center">
@@ -457,9 +459,9 @@ The repositories the rest of this account runs on, most important first.
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-hello-world"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/hello-world.svg"><img src="assets/trophies/achievements/hello-world-day.svg" alt="Hello World: earned, Common"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-opening-move"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/opening-move.svg"><img src="assets/trophies/achievements/opening-move-day.svg" alt="Opening Move: earned, Common"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-veteran"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/veteran.svg"><img src="assets/trophies/achievements/veteran-day.svg" alt="Veteran II: earned, Common, 90% to Veteran III"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-monolith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/monolith.svg"><img src="assets/trophies/achievements/monolith-day.svg" alt="Monolith: 28% (288 of 1,000)"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-bug-hunter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/bug-hunter.svg"><img src="assets/trophies/achievements/bug-hunter-day.svg" alt="Bug Hunter: 24% (6 of 25)"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-merge-master"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/merge-master.svg"><img src="assets/trophies/achievements/merge-master-day.svg" alt="Merge Master: 24% (6 of 25)"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-bug-hunter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/bug-hunter.svg"><img src="assets/trophies/achievements/bug-hunter-day.svg" alt="Bug Hunter: 68% (17 of 25)"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-merge-master"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/merge-master.svg"><img src="assets/trophies/achievements/merge-master-day.svg" alt="Merge Master: 68% (17 of 25)"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-monolith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/monolith.svg"><img src="assets/trophies/achievements/monolith-day.svg" alt="Monolith: 28% (290 of 1,000)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-closer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/closer.svg"><img src="assets/trophies/achievements/closer-day.svg" alt="Closer: 19% (19 of 100)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-stargazer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/stargazer.svg"><img src="assets/trophies/achievements/stargazer-day.svg" alt="Stargazer: 10% (1 of 10)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-fan-club"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/fan-club.svg"><img src="assets/trophies/achievements/fan-club-day.svg" alt="Fan Club: 0% (0 of 100)"></picture></a>
@@ -471,11 +473,11 @@ The repositories the rest of this account runs on, most important first.
 
 <p align="center"><b>Craft</b></p>
 <p align="center">
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-by-the-book"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/by-the-book.svg"><img src="assets/trophies/achievements/by-the-book-day.svg" alt="By the Book II: earned, Epic, 50% to By the Book III"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-by-the-book"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/by-the-book.svg"><img src="assets/trophies/achievements/by-the-book-day.svg" alt="By the Book II: earned, Epic, 51% to By the Book III"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-duet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/duet.svg"><img src="assets/trophies/achievements/duet-day.svg" alt="Duet: earned, Rare"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-green-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/green-machine.svg"><img src="assets/trophies/achievements/green-machine-day.svg" alt="Green Machine II: earned, Rare, 10% to Green Machine III"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-green-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/green-machine.svg"><img src="assets/trophies/achievements/green-machine-day.svg" alt="Green Machine II: earned, Rare, 12% to Green Machine III"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-scribe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/scribe.svg"><img src="assets/trophies/achievements/scribe-day.svg" alt="Scribe: earned, Rare"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-signed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/signed.svg"><img src="assets/trophies/achievements/signed-day.svg" alt="Signed I: earned, Rare, 72% to Signed II"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-signed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/signed.svg"><img src="assets/trophies/achievements/signed-day.svg" alt="Signed I: earned, Rare, 75% to Signed II"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-tested"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/tested.svg"><img src="assets/trophies/achievements/tested-day.svg" alt="Tested: earned, Rare"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-fixer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/fixer.svg"><img src="assets/trophies/achievements/fixer-day.svg" alt="Fixer: earned, Uncommon"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-surgeon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/surgeon.svg"><img src="assets/trophies/achievements/surgeon-day.svg" alt="Surgeon: earned, Uncommon"></picture></a>
@@ -498,7 +500,7 @@ The repositories the rest of this account runs on, most important first.
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-comeback"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/comeback.svg"><img src="assets/trophies/achievements/comeback-day.svg" alt="Comeback: earned, Common"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-long-game"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/long-game.svg"><img src="assets/trophies/achievements/long-game-day.svg" alt="Long Game: 66% (2 of 3)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-weekender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/weekender.svg"><img src="assets/trophies/achievements/weekender-day.svg" alt="Weekender: 34% (9 of 26)"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-year-of-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/year-of-code.svg"><img src="assets/trophies/achievements/year-of-code-day.svg" alt="Year of Code: 12% (38 of 300)"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-year-of-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/year-of-code.svg"><img src="assets/trophies/achievements/year-of-code-day.svg" alt="Year of Code: 13% (39 of 300)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-weekday-warrior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/weekday-warrior.svg"><img src="assets/trophies/achievements/weekday-warrior-day.svg" alt="Weekday Warrior: 11% (23 of 200)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-four-seasons"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/four-seasons.svg"><img src="assets/trophies/achievements/four-seasons-day.svg" alt="Four Seasons: 0% (0 of 1)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-friday-deploy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/friday-deploy.svg"><img src="assets/trophies/achievements/friday-deploy-day.svg" alt="Friday Deploy: 0% (0 of 1)"></picture></a>
@@ -544,9 +546,9 @@ The repositories the rest of this account runs on, most important first.
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-town-hall"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/town-hall.svg"><img src="assets/trophies/achievements/town-hall-day.svg" alt="Town Hall: earned, Rare"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-welcome-mat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/welcome-mat.svg"><img src="assets/trophies/achievements/welcome-mat-day.svg" alt="Welcome Mat: earned, Rare"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-curator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/curator.svg"><img src="assets/trophies/achievements/curator-day.svg" alt="Curator I: earned, Uncommon, 66% to Curator II"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-documented"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/documented.svg"><img src="assets/trophies/achievements/documented-day.svg" alt="Documented II: earned, Uncommon, 40% to Documented III"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-documented"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/documented.svg"><img src="assets/trophies/achievements/documented-day.svg" alt="Documented II: earned, Uncommon, 44% to Documented III"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-licensed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/licensed.svg"><img src="assets/trophies/achievements/licensed-day.svg" alt="Licensed II: earned, Uncommon, 40% to Licensed III"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-front-door"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/front-door.svg"><img src="assets/trophies/achievements/front-door-day.svg" alt="Front Door: 20% (1 of 5)"></picture></a>
+  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-front-door"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/front-door.svg"><img src="assets/trophies/achievements/front-door-day.svg" alt="Front Door: 40% (2 of 5)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-open-hand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/open-hand.svg"><img src="assets/trophies/achievements/open-hand-day.svg" alt="Open Hand: 0% (0 of 1)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/roadmap.svg"><img src="assets/trophies/achievements/roadmap-day.svg" alt="Roadmap: 0% (0 of 5)"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-tidy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/tidy.svg"><img src="assets/trophies/achievements/tidy-day.svg" alt="Tidy: 0% (0 of 5)"></picture></a>
@@ -571,7 +573,6 @@ The repositories the rest of this account runs on, most important first.
 <p align="center"><b>Maker</b></p>
 <p align="center">
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-badge-maker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/badge-maker.svg"><img src="assets/trophies/achievements/badge-maker-day.svg" alt="Badge Maker: earned, Legendary"></picture></a>
-  <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-pathfinder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/pathfinder.svg"><img src="assets/trophies/achievements/pathfinder-day.svg" alt="Pathfinder: earned, Legendary"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-standard-bearer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/standard-bearer.svg"><img src="assets/trophies/achievements/standard-bearer-day.svg" alt="Standard Bearer: earned, Legendary"></picture></a>
   <a href="https://github.com/tannergolden/markdown/blob/HEAD/docs/references/Catalogue.md#profile-trophy-maker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trophies/achievements/trophy-maker.svg"><img src="assets/trophies/achievements/trophy-maker-day.svg" alt="Trophy Maker: earned, Legendary"></picture></a>
 </p>

@@ -617,21 +617,21 @@ version and the major tag a stub pins to follow it. Redrawn every Wednesday.
 <!-- notes:start -->
 
 > [!NOTE]
-> **GitHub changelog · 30 Nov.** [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes)
+> **GitHub changelog · 3 Dec.** [GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/)
 
 > [!TIP]
-> **Beginner · JavaScript.** Get the last element of an array with `items.at(-1)`: negative indexes count back from the end, whereas `items[-1]` just looks up a property named `"-1"` and returns `undefined`.
+> **Intermediate · JavaScript.** Drop `console.count('render')` into a function to log how many times it has run so far, a quick way to spot components or handlers that fire far more often than you expect.
 
 > [!IMPORTANT]
-> **End of life · [Electron 44](https://endoflife.date/electron).** Electron 44 stops getting security fixes on 2 March 2027. Move to 45, the newest release.
+> **End of life · [PHP 8.2](https://endoflife.date/php).** PHP 8.2 stops getting security fixes on 31 December 2026. Move to 8.6, the newest release.
 
 > [!WARNING]
-> **Advanced · SQL.** Binding parameters does not stop `%` and `_` in user input from acting as wildcards inside a `LIKE` pattern, so a search for `a_b` also matches `axb`. Escape them and declare the escape character with `ESCAPE`.
+> **Professional · Tooling.** `jq` reads a whole JSON document into memory before filtering it, so running it on a multi-gigabyte export can exhaust RAM on a shared host. Use `jq --stream`, or produce newline-delimited JSON that tools can process one record at a time.
 
 > [!CAUTION]
-> **Actively exploited · [CVE-2026-132165](https://nvd.nist.gov/vuln/detail/CVE-2026-132165).** Drupal Core: Drupal Core Remote Code Execution Vulnerability. Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…
+> **Actively exploited · [CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934).** Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability. Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…
 
-<sub>Redrawn every Monday, at random, from 5,000 curated notes and five open data sources. Week 49 of 2026. Open data this week: GitHub changelog, endoflife.date, CISA KEV.</sub>
+<sub>Redrawn every Monday, at random, from 5,000 curated notes and five open data sources. Week 50 of 2026. Open data this week: GitHub changelog, endoflife.date, CISA KEV.</sub>
 
 <!-- notes:end -->
 

@@ -24,6 +24,7 @@ _Typed around the markers, drawn between them._
 | Block                | In `README.md`                                                                       | Drawn by   | From                                                   |
 | :------------------- | :----------------------------------------------------------------------------------- | :--------- | :----------------------------------------------------- |
 | Header and badges    | `markdown:header`, `markdown:badges`                                                 | the kit    | GitHub's figures, and `banners:` and `badges:`         |
+| Overhaul alert       | none                                                                                 | by hand    |                                                        |
 | About Me             | none                                                                                 | by hand    |                                                        |
 | Play Against Me      | its prose by hand, then `markdown:element:chess`, `checkers`, `pentago` and `tictac` | the kit    | each game's region of the settings                     |
 | Hall of Fame         | `markdown:element:hall-of-fame`                                                      | the kit    | the `hall` region                                      |

@@ -36,6 +36,11 @@ type: index
 </div>
 <!-- markdown:badges:end -->
 
+> [!CAUTION]
+> I'm doing a major overhaul of all my repositories to follow my standards
+> documentation more closely. Until it's done, expect their files, links and
+> workflows to change.
+
 ---
 
 ## 💡 About Me
